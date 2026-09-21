@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "7ef94ab6a0645cd228e25ed8",
+  "owner": "juqvks",
+  "repo": "page-8fcba3e3663108e7c561e83b",
+  "title": "猪云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "8fcba3e3663108e7c561e83b",
+      "a": "猪云",
+      "b": "机场官网线路发布页",
+      "entity": "猪云",
+      "brand": "猪云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "702fcea7b0b5e418571965d23af01f9d1d7867452994e716f13299543b6efbbb",
+      "content": {
+        "primary_entity": "猪云",
+        "keyword1": "猪云",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_TITLE": "多端客户端选择",
+          "AI_CLIENTS_INTRO": "猪云支持在常用系统上导入订阅，选择适合设备的客户端即可开始使用。",
+          "AI_CLOSING_TITLE": "分档订阅",
+          "AI_CLOSING_TEXT": "按设备数量与月流量挑选套餐，年付可省两个月费用。",
+          "AI_DESCRIPTION": "，围绕基础版、旗舰版与团队版三档订阅，用户可按月流量、设备数量与线路等级来选择：基础版每月 100GB 流量支持 3 台设备，旗舰版每月 300GB 流量支持 5 台设备并含 IPLC 专线优化，团队版每月 1000GB 流量最多支持 20 台设备。年付价格更划算，适合长期使用。",
+          "AI_FAQ_ANSWER_1": "按需选择：基础版适合 1-2 人轻度使用，旗舰版适合多设备并需要专线优化的用户，团队版适合 10 台以上设备或小团队协作。",
+          "AI_FAQ_ANSWER_2": "可以，Windows、macOS、iOS、Android 等系统都能通过对应客户端导入订阅链接，具体以客户端文档为准。",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台，旗舰版 5 台，团队版最多 20 台。超额时可升级套餐或为额外设备单独订阅。",
+          "AI_FAQ_ANSWER_4": "月付适合短期试用或流量波动较大的场景；年付折算后相当于十个月价格，适合长期稳定使用。",
+          "AI_FAQ_ANSWER_5": "旗舰版与团队版包含流媒体与游戏加速优化线路，基础版覆盖基础流媒体解锁，可按需升级。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐流量。",
+          "AI_FAQ_QUESTION_1": "不同套餐如何选择？",
+          "AI_FAQ_QUESTION_2": "订阅能否在多个客户端使用？",
+          "AI_FAQ_QUESTION_3": "同时在线设备数量不够怎么办？",
+          "AI_FAQ_QUESTION_4": "月付与年付有什么区别？",
+          "AI_FAQ_QUESTION_5": "流媒体与游戏加速支持哪些套餐？",
+          "AI_FAQ_TITLE": "套餐与使用疑问",
+          "AI_FEATURES_TITLE": "选购要点",
+          "AI_FEATURES_INTRO": "从设备数量、流量与线路三方面对比三档套餐。",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台，按家庭或团队规模选择。",
+          "AI_FEATURE_TEXT_2": "月流量从 100GB 到 1000GB 三档覆盖，重度使用可考虑团队版。",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线游戏加速，团队版提供 VIP 高带宽与定制路由。",
+          "AI_FEATURE_TITLE_1": "设备数量",
+          "AI_FEATURE_TITLE_2": "月流量",
+          "AI_FEATURE_TITLE_3": "线路等级",
+          "AI_GUIDE_TITLE": "订阅使用三步",
+          "AI_GUIDE_INTRO": "先选套餐，再核对设备适配，最后在客户端中导入订阅。",
+          "AI_HERO_SUBTITLE": "多档订阅，按需选择",
+          "AI_HERO_INTRO": "猪云提供基础版、旗舰版与团队版三档订阅，按月流量、设备数量与线路等级区分，用户可按实际使用场景选择，并通过订阅链接在常用客户端中导入使用。",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖轻度到团队使用",
+          "AI_HIGHLIGHT_2": "年付折算相当于十个月价格",
+          "AI_HIGHLIGHT_3": "按设备数量与流量灵活选择",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，按需选择。",
+          "AI_STEP_TEXT_1": "比较基础版、旗舰版与团队版的流量、设备数与价格，确定档位。",
+          "AI_STEP_TEXT_2": "确认所用设备数量与系统是否在套餐支持范围内，避免超出限制。",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅链接，按客户端文档完成节点选择与连接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "核对适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "猪云订阅选择"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "tianjinxingwei.cn",
+    "host": "tianjinxingwei.cn"
+  },
+  "file_hashes": {
+    "index.html": "f75e1d7c94421fbbe27321f44436d557a69beb45ae519c05446f4d3c6ce77e1d",
+    "sitemap.xml": "741f1ad2c93a17aca7e122bc8ed5e34dc68ca01921dfe35213c441196e0b3124",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "bda84a36d2fec33bb1d52343876e8cb60a6106b61752a81ecec50a80aad27df4",
+    "robots.txt": "09fd1a360fc9d3ddf3e590f8c0a7b15ccf6f7742dc51a630c9e7c4e3a5d4de03",
+    "30f7cdbd48a43ea181bcf01c7eb4ce5c.txt": "f273a0966a0e25a5a076e28af64d5a34ffa01565e50856d4b051ca075e744331"
+  },
+  "revision": "f37062a7f8634470a7255a243e03566e50ae9ead42d968ac5920420a1f312531"
+}
